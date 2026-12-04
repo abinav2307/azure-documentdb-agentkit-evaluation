@@ -1,0 +1,20 @@
+{
+  "name": "azure-documentdb-agentkit-evaluation",
+  "private": true,
+  "type": "module",
+  "description": "Multi-agent review framework with standalone Azure OpenAI and Claude Code runtimes",
+  "scripts": {
+    "test": "node --test review-kit/tests/",
+    "review:azure": "node review-kit/scripts/review-azure.mjs",
+    "documentdb": "node review-kit/scripts/review-documentdb.mjs"
+  },
+  "dependencies": {
+    "@azure/identity": "^4.14.1",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "openai": "^7.64.0",
+    "mongodb": "^7.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
